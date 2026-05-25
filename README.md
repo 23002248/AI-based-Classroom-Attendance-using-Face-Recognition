@@ -207,29 +207,3 @@ The system generates:
 
 ---
 
-##  Screenshots
-
-_Add project screenshots here_
-
-```bash
-screenshots/
-```
-
----
-
-##  Contributors
-
-- Your Name
-- Team Members
-
----
-
-##  License
-
-This project is developed for educational purposes.
-
----
-
-## ⭐ GitHub Repository
-
-If you like this project, give it a ⭐ on GitHub!
